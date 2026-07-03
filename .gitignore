@@ -1,0 +1,29 @@
+# Emacs backup / autosave
+*~
+\#*\#
+.\#*
+
+# Emacs packages / cache
+elpa/
+eln-cache/
+auto-save-list/
+transient/
+url/
+request/
+straight/
+var/
+
+# Native compile
+*.eln
+
+# Local / private files
+custom.el
+authinfo
+.authinfo
+.authinfo.gpg
+secrets.el
+private.el
+.env
+
+# macOS
+.DS_Store
